@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Protest+Guerrilla&display=swap');
+
+* {
+    padding: 0px;
+    margin: 0px;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background-color:linear-gradient(red,blue);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+    color: white;
+    height: 50px;
+}
+
+ul {
+    display: flex;
+}
+
+ul li {
+    list-style: none;
+    padding: 0 13px;
+
+}
+
+ul li a {
+    color: aliceblue;
+    text-decoration: none;
+}
+
+ul>li>a:hover {
+    color: brown;
+}
+input{
+    min-width: 23vw;
+    padding: 3px 12px;
+    border: 2px solid black;
+    border-radius: 4px;
+    font-size: 20px;
+}
+#resultCont  div::first-letter{
+    text-transform: uppercase;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+}
+
+main {
+    min-height: 90vh;
+    padding: 3px;
+}
+
+.container {
+
+    max-width: 100vh;
+    margin: auto;
+    padding: 15px;
+}
+
+.container h1 {
+    padding: 12px 0px;
+}
+
+.btn {
+    background-color: black;
+    color: white;
+    padding: 9px 12px;
+    border: 1px solid gray;
+    border-radius: 6px;
+    cursor: pointer;
+    min-width: 11vw;
+}
+#reset{
+     background-color: black;
+    color: white;
+    padding: 9px 12px;
+    border: 1px solid gray;
+    border-radius: 6px;
+    cursor: pointer;
+    min-width: 13.5vw;
+}
+
+@media only screen and (max-width:600px) {
+
+    .container {
+        font-size: 12px;
+    }
+
+    nav {
+        flex-direction: column;
+
+    }
+
+    .logo {
+        padding: 6px 0;
+    }
+}

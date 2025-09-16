@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <hearder>
+        <nav>
+            <div class="logo"> i validate </div>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/">About</a></li>
+                <li><a href="/">Contact Us</a></li>
+            </ul>
+        </nav>
+    </hearder>
+    <main>
+
+        <div class="container">
+            <h1>Enter your email to valiadte</h1>
+            <form id="myform"action="/submit-form" method="post">
+                <label for="username" style="font-size: 19px;"><b>Email</b></label><br>
+                <input type="text" placeholder="enter your email to validate" id="username" name="username"
+                    required><br><br>
+
+
+                <button id="submitBtn" class="btn" type="submit">Submit</button>
+                <button id="reset" type="reset">Reset</button>
+            </form>
+
+        </div>
+        <div class="container">
+            <h2>Your results</h2>
+            <div id="resultCont">
+                your result will show here
+
+            </div>
+        </div>
+    </main>
+    <footer>
+        CopyRight | ivalidate.com | All Right Reserved
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
